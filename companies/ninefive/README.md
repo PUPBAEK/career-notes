@@ -28,7 +28,7 @@
 | [lg-bestshop.md](lg-bestshop.md) | HSAD_LG 베스트샵 리테일 플랫폼 |
 | [samsung-healthcare-cms.md](samsung-healthcare-cms.md) | 삼성 헬스케어·메디슨 글로벌 CMS |
 | [hsad-ai-agent.md](hsad-ai-agent.md) | HSAD AI 에이전트 플랫폼 |
-| [others.md](others.md) | 삼성DS 운영, 블라썸클라우드, 라오나크, SK 티우주, 현대EP |
+| [others.md](others.md) | 삼성DS 운영, 난정평화교육원, 블라썸클라우드, 라오나크, SK 티우주, 현대EP |
 
 ## 공통 어필 포인트
 - RFP 분석 → 제안서 → PT → 수주 → 실행까지 일관되게 책임
